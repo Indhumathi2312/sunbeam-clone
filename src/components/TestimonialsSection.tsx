@@ -5,24 +5,24 @@ export function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="flex w-full flex-col items-center overflow-hidden py-10 lg:py-20"
+      className="flex w-full flex-col items-center overflow-hidden py-10 min-[1200px]:py-20"
     >
       <div className="flex w-full max-w-[1200px] flex-col items-center gap-10 px-5">
         <div className="flex w-full max-w-[780px] flex-col items-center">
-          <h2 className="font-display text-center text-[40px] font-medium leading-[1.2em] text-[#1a1a1a] md:text-[44px] lg:text-[54px]">
+          <h2 className="font-display text-center text-[39px] font-medium leading-[1.2em] text-[#1a1a1a] min-[320px]:text-[44px] min-[1200px]:text-[54px]">
             {testimonialsData.heading}
           </h2>
         </div>
 
         {/* 3-column Staggered Testimonials Grid */}
-        <div className="flex w-full max-w-[1000px] flex-col items-start gap-6 md:flex-row md:gap-3">
+        <div className="flex w-full max-w-[1000px] flex-col items-start gap-6 min-[810px]:flex-row min-[810px]:gap-3">
           {testimonialsData.columns.map((column, colIndex) => {
             const isMiddle = colIndex === 1;
             return (
               <div
                 key={colIndex}
                 className={`flex w-full flex-1 flex-col items-center gap-6 ${
-                  isMiddle ? "md:pt-0" : "md:pt-6"
+                  isMiddle ? "min-[810px]:pt-0" : "min-[810px]:pt-6"
                 }`}
               >
                 {column.map((item) => (

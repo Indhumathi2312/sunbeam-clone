@@ -12,7 +12,7 @@ export function HeroSection() {
   );
 
   return (
-    <section className="relative flex w-full flex-col items-center overflow-hidden pt-6 pb-10 md:pt-10 lg:pt-10">
+    <section className="relative flex w-full flex-col items-center gap-5 overflow-hidden pt-[120px] pb-10 min-[810px]:pt-20 min-[1200px]:py-10">
       {/* Main Hero Canvas */}
       <div className="relative flex min-h-[600px] w-full max-w-[1240px] flex-col items-center justify-center rounded-[24px] py-20">
         {/* Floating Decorative Elements */}
@@ -71,12 +71,12 @@ export function HeroSection() {
             </div>
 
             {/* Headline */}
-            <h1 className="font-display max-w-[780px] text-center text-[40px] font-medium leading-[1.2em] text-[#1a1a1a] md:text-[55px] lg:text-[64px]">
+            <h1 className="font-display max-w-[780px] text-center text-[40px] font-medium leading-[1.2em] text-[#1a1a1a] min-[810px]:text-[55px] min-[1200px]:text-[64px]">
               {heroData.headline}
             </h1>
 
             {/* Subtitle */}
-            <p className="font-sans-jost max-w-[520px] text-center text-[19px] font-normal leading-[1.4em] text-[#535353] lg:text-[21px]">
+            <p className="font-sans-jost max-w-[520px] text-center text-[18px] font-normal leading-[1.4em] text-[#535353] min-[320px]:text-[19px] md:text-[21px]">
               {heroData.subtitle}
             </p>
           </div>
@@ -100,7 +100,7 @@ export function HeroSection() {
         <div
           role="tablist"
           aria-label="Sunbeam product modules"
-          className="flex w-full max-w-[676px] snap-x snap-proximity items-center justify-start gap-3 overflow-x-auto py-1 sm:justify-center"
+          className="flex w-full max-w-[676px] snap-x snap-proximity items-center justify-start gap-3 overflow-x-auto py-1 min-[810px]:justify-center"
         >
           {heroData.showcaseTabs.map((tab) => {
             const isSelected = activeTab === tab.id;
@@ -139,7 +139,7 @@ export function HeroSection() {
             return (
               <div
                 key={tab.id}
-                className={`absolute -bottom-[24px] left-1/2 aspect-[1.70323] w-[90%] -translate-x-1/2 overflow-hidden rounded-[8px] shadow-[0_20px_18px_-3px_rgba(0,0,0,0.09)] transition-all duration-400 md:-bottom-[47px] ${
+                className={`absolute -bottom-[24px] left-1/2 aspect-[1.70323] w-[90%] -translate-x-1/2 overflow-hidden rounded-[8px] shadow-[0_20px_18px_-3px_rgba(0,0,0,0.09)] transition-all duration-400 min-[810px]:-bottom-[47px] ${
                   isSelected
                     ? "pointer-events-auto translate-y-0 opacity-100"
                     : "pointer-events-none translate-y-3 opacity-0"
@@ -159,7 +159,7 @@ export function HeroSection() {
       {/* Expandable Benefit Cards Strip */}
       <div className="w-full max-w-[1240px] px-5">
         {/* Desktop Accordion Row */}
-        <div className="hidden w-full flex-nowrap items-center gap-2 rounded-[32px] bg-[#eeebe7] p-2 lg:flex">
+        <div className="hidden w-full flex-nowrap items-center gap-2 rounded-[32px] bg-[#eeebe7] p-2 min-[1200px]:flex">
           {heroData.benefitCards.map((card) => {
             const isOpen = activeCardId === card.id;
             return (
@@ -217,22 +217,22 @@ export function HeroSection() {
         </div>
 
         {/* Tablet & Mobile Grid */}
-        <div className="grid grid-cols-1 gap-2 rounded-[32px] bg-[#eeebe7] p-2 md:grid-cols-2 lg:hidden">
+        <div className="grid grid-cols-1 gap-2 rounded-[32px] bg-[#eeebe7] p-2 min-[810px]:grid-cols-2 min-[1200px]:hidden">
           {heroData.benefitCards.map((card, index) => (
             <div
               key={card.id}
               className={`flex flex-col justify-between overflow-hidden rounded-[24px] bg-white p-2 ${
-                index === 2 ? "md:col-span-2 md:flex-row" : ""
+                index === 2 ? "min-[810px]:col-span-2 min-[810px]:flex-row" : ""
               }`}
             >
-              <div className="flex flex-1 flex-col items-start gap-4 px-4 py-6">
+              <div className="flex flex-1 flex-col items-start gap-4 px-4 py-6 min-[810px]:justify-between min-[810px]:p-6">
                 <img
                   src={card.icon}
                   alt={card.iconAlt}
                   className="h-16 w-16 object-cover"
                 />
                 <div className="flex flex-col gap-1.5">
-                  <h5 className="font-display text-[23px] font-medium leading-[1.2em] text-[#1a1a1a]">
+                  <h5 className="font-display text-[20px] font-medium leading-[1.2em] text-[#1a1a1a] min-[320px]:text-[23px] md:text-[24px]">
                     {card.title}
                   </h5>
                   <p className="font-sans-jost text-[16px] font-normal leading-[1.4em] text-[#52525b]">
@@ -243,8 +243,8 @@ export function HeroSection() {
               <div
                 className={`overflow-hidden rounded-[16px] ${
                   index === 2
-                    ? "h-[320px] w-full md:h-auto md:max-w-[350px] md:flex-1"
-                    : "h-[300px] w-full"
+                    ? "h-[350px] w-full min-[810px]:h-[402px] min-[810px]:max-w-[350px] min-[810px]:flex-1"
+                    : "h-[350px] w-full min-[810px]:h-[320px]"
                 }`}
               >
                 <img

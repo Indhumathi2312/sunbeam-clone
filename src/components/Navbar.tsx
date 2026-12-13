@@ -35,7 +35,7 @@ export function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 h-20 w-full bg-[#fafafa]/80 backdrop-blur-[30px]">
       <div className="mx-auto flex h-full w-full max-w-[1200px] items-center justify-between gap-5 px-5">
         {/* Brand */}
-        <div className="flex min-w-0 items-center gap-5 lg:min-w-[240px]">
+        <div className="flex min-w-0 items-center gap-5 min-[1200px]:min-w-[240px]">
           <Link
             href="/"
             aria-current={pathname === "/" ? "page" : undefined}
@@ -48,7 +48,7 @@ export function Navbar() {
         {/* Desktop Links */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden flex-1 items-center justify-center gap-5 lg:flex"
+          className="hidden flex-1 items-center justify-center gap-5 min-[1200px]:flex"
         >
           <div
             ref={dropdownRef}
@@ -133,7 +133,7 @@ export function Navbar() {
         </nav>
 
         {/* Desktop Actions */}
-        <div className="hidden items-center justify-end gap-4 lg:flex">
+        <div className="hidden items-center justify-end gap-4 min-[1200px]:flex">
           <SecondaryButton
             label={siteConfig.loginCta.label}
             href={siteConfig.loginCta.href}
@@ -151,7 +151,7 @@ export function Navbar() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav-drawer"
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="relative flex h-11 w-11 cursor-pointer items-center justify-center rounded-xl lg:hidden"
+          className="relative flex h-11 w-11 cursor-pointer items-center justify-center rounded-xl min-[1200px]:hidden"
         >
           <span
             className={`absolute h-[2px] w-5 rounded-full bg-[#1c1917] transition-all duration-200 ${
@@ -171,7 +171,7 @@ export function Navbar() {
         <nav
           id="mobile-nav-drawer"
           aria-label="Mobile Navigation"
-          className="max-h-[calc(100dvh-80px)] overflow-y-auto border-b border-[#e9e6e1] bg-[#fafafa] px-5 pb-10 pt-2 lg:hidden"
+          className="max-h-[calc(100dvh-80px)] overflow-y-auto border-b border-[#e9e6e1] bg-[#fafafa] px-5 pb-10 pt-2 min-[1200px]:hidden"
         >
           <div className="flex flex-col gap-2">
             {navLinks.map((item) => {

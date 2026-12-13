@@ -8,12 +8,12 @@ export function FooterSection() {
   return (
     <footer
       id="footer"
-      className="relative flex w-full flex-col items-center overflow-visible bg-[#fafaf9] px-5 pb-10 lg:pb-[60px]"
+      className="relative flex w-full flex-col items-center overflow-visible bg-[#fafaf9] px-5 pb-10 min-[1200px]:pb-[60px]"
     >
       {/* Pre-footer CTA Banner */}
       <div
         id="cta"
-        className="relative flex w-full max-w-[1200px] flex-col items-center justify-start px-5 pt-20 pb-10 lg:pt-[256px] lg:pb-20"
+        className="relative flex w-full max-w-[1200px] flex-col items-center justify-start px-5 pt-20 pb-10 min-[810px]:pt-[256px] min-[810px]:pb-20"
       >
         {/* Blurred Accent Dots */}
         <div aria-hidden="true" className="footer-dec-pink-dot" />
@@ -63,10 +63,10 @@ export function FooterSection() {
         {/* CTA Copy & Button */}
         <div className="relative z-[2] flex w-full max-w-[780px] flex-col items-center gap-8">
           <div className="flex w-full flex-col items-center gap-1">
-            <h2 className="font-display text-center text-[40px] font-medium leading-[1.2em] text-[#1a1a1a] md:text-[55px] lg:text-[64px]">
+            <h2 className="font-display text-center text-[40px] font-medium leading-[1.2em] text-[#1a1a1a] min-[810px]:text-[55px] min-[1200px]:text-[64px]">
               {footerData.cta.title}
             </h2>
-            <p className="font-sans-jost text-center text-[19px] font-normal leading-[1.4em] text-[#535353] lg:text-[21px]">
+            <p className="font-sans-jost text-center text-[18px] font-normal leading-[1.4em] text-[#535353] min-[320px]:text-[19px] md:text-[21px]">
               {footerData.cta.subtitle}
             </p>
           </div>
@@ -78,11 +78,11 @@ export function FooterSection() {
       </div>
 
       {/* Glassmorphic Footer Card */}
-      <div className="relative z-[2] flex w-full max-w-[1200px] flex-col items-start gap-10 rounded-[24px] border border-[#eeebe7] bg-white/80 px-5 py-10 backdrop-blur-[20px] md:px-10">
-        <div className="flex w-full flex-col gap-10 md:px-5">
-          <div className="flex w-full flex-wrap items-start justify-between gap-10 md:gap-12 lg:gap-[91px]">
+      <div className="relative z-[2] flex w-full max-w-[1200px] flex-col items-start gap-10 rounded-[24px] border border-[#eeebe7] bg-white/80 px-5 py-10 backdrop-blur-[20px] min-[810px]:px-10">
+        <div className="flex w-full flex-col gap-10 min-[810px]:px-5">
+          <div className="flex w-full flex-wrap items-start justify-between gap-x-[91px] gap-y-10 min-[810px]:gap-x-12 min-[810px]:gap-y-[88px] min-[1200px]:gap-[91px]">
             {/* Brand & Social Column */}
-            <div className="flex min-w-[240px] flex-1 flex-col items-start gap-5 md:gap-10">
+            <div className="flex w-full flex-col items-start gap-2 min-[810px]:w-auto min-[810px]:min-w-[240px] min-[810px]:flex-1 min-[810px]:gap-10">
               <Link
                 href="/"
                 className="font-display text-[26px] font-extrabold leading-none tracking-[-0.03em] text-[#1a1a1a] no-underline"
