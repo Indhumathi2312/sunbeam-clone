@@ -141,49 +141,16 @@ export function IntegrationsHubMascot({
 
 export function FooterGreenMascot({ className = "" }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 112 112"
-      className={`h-full w-full drop-shadow-[0_10px_22px_rgba(163,230,53,0.28)] ${className}`}
-      aria-label="Mr. Green smiley mascot"
-    >
-      <defs>
-        <linearGradient id="mrGreenGrad" x1="15%" y1="10%" x2="85%" y2="90%">
-          <stop offset="0%" stopColor="#dbfc74" />
-          <stop offset="55%" stopColor="#ccf062" />
-          <stop offset="100%" stopColor="#86efac" />
-        </linearGradient>
-      </defs>
-      <g transform="rotate(10 56 56)">
-        <rect
-          x="16"
-          y="16"
-          width="80"
-          height="80"
-          rx="26"
-          fill="url(#mrGreenGrad)"
-        />
-        <path
-          d="M37 49 C40 43, 46 43, 49 49"
-          fill="none"
-          stroke="#1f3a2e"
-          strokeWidth="3.6"
-          strokeLinecap="round"
-        />
-        <path
-          d="M63 49 C66 43, 72 43, 75 49"
-          fill="none"
-          stroke="#1f3a2e"
-          strokeWidth="3.6"
-          strokeLinecap="round"
-        />
-        <path
-          d="M44 63 C50 71, 62 71, 68 63"
-          fill="none"
-          stroke="#1f3a2e"
-          strokeWidth="3.8"
-          strokeLinecap="round"
-        />
-      </g>
-    </svg>
+    <ScallopedLimeSun
+      idPrefix="sunbeamFooterGreen"
+      grainSeed={19}
+      eyePathLeft="M50 49 C53 37, 64 37, 67 49"
+      eyePathRight="M73 49 C76 37, 87 37, 90 49"
+      mouthPath="M54 60 C59 81, 81 81, 86 60"
+      faceClassName="animate-sun-face"
+      className={className}
+      ariaLabel="Mr. Green scalloped lime mascot"
+      shadowClassName="drop-shadow-[0_10px_22px_rgba(148,224,24,0.22)]"
+    />
   );
 }
